@@ -41,12 +41,12 @@
 ### Latest posts
 
 <p align="center">
-<!-- BLOG-POST-LIST:START --><a href="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/"><img src="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/social.png" width="49%" alt="Tailscale 与 Shadowrocket 的路由冲突"></a>
+<!-- BLOG-POST-LIST:START --><a href="https://blog.kkkzoz.top/posts/ml-systems/test-time-scaling/"><img src="https://blog.kkkzoz.top/posts/ml-systems/test-time-scaling/social.png" width="49%" alt="LLM 中的 Test-Time Scaling"></a>
+<a href="https://blog.kkkzoz.top/posts/ml-systems/dspark-speculative-decoding/"><img src="https://blog.kkkzoz.top/posts/ml-systems/dspark-speculative-decoding/social.png" width="49%" alt="DSpark 推测解码原理"></a>
+<a href="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/"><img src="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/social.png" width="49%" alt="Tailscale 与 Shadowrocket 的路由冲突"></a>
 <a href="https://blog.kkkzoz.top/posts/tools/proxy-dns/"><img src="https://blog.kkkzoz.top/posts/tools/proxy-dns/social.png" width="49%" alt="代理环境下的 DNS 解析"></a>
 <a href="https://blog.kkkzoz.top/posts/tools/proxy-modes/"><img src="https://blog.kkkzoz.top/posts/tools/proxy-modes/social.png" width="49%" alt="系统代理、REDIRECT、TPROXY 与 TUN"></a>
-<a href="https://blog.kkkzoz.top/posts/tools/nfs-uid-gid/"><img src="https://blog.kkkzoz.top/posts/tools/nfs-uid-gid/social.png" width="49%" alt="NFS 中的 UID/GID 映射"></a>
-<a href="https://blog.kkkzoz.top/posts/ml-systems/binary-coding-quantization/"><img src="https://blog.kkkzoz.top/posts/ml-systems/binary-coding-quantization/social.png" width="49%" alt="Binary-Coding Quantization"></a>
-<a href="https://blog.kkkzoz.top/posts/ml-systems/math/eval-significance/"><img src="https://blog.kkkzoz.top/posts/ml-systems/math/eval-significance/social.png" width="49%" alt="评测结果的标准误、z 值与配对检验"></a>
+<a href="https://blog.kkkzoz.top/posts/ml-systems/math/lagrange-allocation/"><img src="https://blog.kkkzoz.top/posts/ml-systems/math/lagrange-allocation/social.png" width="49%" alt="可分凸资源分配与拉格朗日乘子"></a>
 <!-- BLOG-POST-LIST:END -->
 </p>
 <p align="right"><sub><a href="https://blog.kkkzoz.top/archive/">All posts →</a></sub></p>
