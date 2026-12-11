@@ -46,7 +46,7 @@
 <a href="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/"><img src="https://blog.kkkzoz.top/posts/tools/tailscale-shadowrocket/social.png" width="49%" alt="Tailscale 与 Shadowrocket 的路由冲突"></a>
 <a href="https://blog.kkkzoz.top/posts/tools/proxy-dns/"><img src="https://blog.kkkzoz.top/posts/tools/proxy-dns/social.png" width="49%" alt="代理环境下的 DNS 解析"></a>
 <a href="https://blog.kkkzoz.top/posts/tools/proxy-modes/"><img src="https://blog.kkkzoz.top/posts/tools/proxy-modes/social.png" width="49%" alt="系统代理、REDIRECT、TPROXY 与 TUN"></a>
-<a href="https://blog.kkkzoz.top/posts/ml-systems/math/lagrange-allocation/"><img src="https://blog.kkkzoz.top/posts/ml-systems/math/lagrange-allocation/social.png" width="49%" alt="可分凸资源分配与拉格朗日乘子"></a>
+<a href="https://blog.kkkzoz.top/posts/tools/nfs-uid-gid/"><img src="https://blog.kkkzoz.top/posts/tools/nfs-uid-gid/social.png" width="49%" alt="NFS 中的 UID/GID 映射"></a>
 <!-- BLOG-POST-LIST:END -->
 </p>
 <p align="right"><sub><a href="https://blog.kkkzoz.top/archive/">All posts →</a></sub></p>
